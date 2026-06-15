@@ -1,21 +1,9 @@
+import { MOCK_USERS, MOCK_PRIORITIES } from "../mockDataGenerator";
+
 export function useUsers() {
-  return {
-    data: [
-      {
-        id: "1",
-        full_name: "Equipo1",
-      },
-    ],
-  }
+  return { data: MOCK_USERS, isLoading: false };
 }
 
 export function usePriorities() {
-  return {
-    data: [
-      {
-        id: "1",
-        name: "Crítica",
-      },
-    ],
-  }
+  return { data: MOCK_PRIORITIES, isLoading: false };
 }

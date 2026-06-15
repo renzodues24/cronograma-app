@@ -1,12 +1,10 @@
+import { MOCK_PROJECTS } from "../mockDataGenerator";
+
 export function useProjects() {
+  
   return {
-    data: [
-      {
-        id: "1",
-        code: "P1123",
-        name: "PRUEBA 07",
-      },
-    ],
+    data: MOCK_PROJECTS,
     isLoading: false,
-  }
+    error: null,
+  };
 }
